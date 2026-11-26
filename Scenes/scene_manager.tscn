@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://chkyd2pe4go0p"]
+
+[ext_resource type="Script" uid="uid://dab5usukdrc4a" path="res://Scripts/scene_manager.gd" id="1_mk1ro"]
+
+[node name="SceneManager" type="Node" unique_id=434807372]
+script = ExtResource("1_mk1ro")
+
+[node name="Global2D" type="Node2D" parent="." unique_id=453936217]
+
+[node name="Global3D" type="Node3D" parent="." unique_id=1102043406]
+
+[node name="GlobalGUI" type="Control" parent="." unique_id=1279977726]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0

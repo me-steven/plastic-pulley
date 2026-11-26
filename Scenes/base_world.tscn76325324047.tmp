@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://bnj3f2rqu2a7n"]
+
+[ext_resource type="PackedScene" uid="uid://d1r3gh5lgck3y" path="res://Scenes/character_controller.tscn" id="1_81m6x"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_5h7k8"]
+size = Vector2(50, 50)
+orientation = 1
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_5h7k8"]
+margin = 0.01
+
+[sub_resource type="Environment" id="Environment_81m6x"]
+background_mode = 2
+
+[node name="BaseWorld" type="Node3D" unique_id=174032039]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=683158802]
+mesh = SubResource("QuadMesh_5h7k8")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D" unique_id=1666868748]
+disable_mode = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/StaticBody3D" unique_id=98195464]
+shape = SubResource("WorldBoundaryShape3D_5h7k8")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=817387959]
+environment = SubResource("Environment_81m6x")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="WorldEnvironment" unique_id=431329090]
+transform = Transform3D(1, 0, 0, 0, 0.44861707, 0.8937241, 0, -0.8937241, 0.44861707, 0, 0, 0)
+
+[node name="CharacterBody3D" parent="." unique_id=1985814957 instance=ExtResource("1_81m6x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0287328, 0)
+_run_speed = 2.0
+_sprint_speed = 5.5
+_walk_speed = 1.25
+max_health = 100
+max_stamina = 100

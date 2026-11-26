@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://je0th3kww0jo"]
+
+[ext_resource type="Script" uid="uid://behet3ciabopw" path="res://Scripts/player_camera.gd" id="1_asj12"]
+
+[sub_resource type="CameraAttributesPhysical" id="CameraAttributesPhysical_p76x4"]
+auto_exposure_enabled = true
+
+[node name="player_camera" type="Node3D" unique_id=85276677]
+script = ExtResource("1_asj12")
+
+[node name="Node3D" type="Node3D" parent="." unique_id=860268398]
+
+[node name="SpringArm3D" type="SpringArm3D" parent="Node3D" unique_id=207622136]
+spring_length = 6.0
+
+[node name="Camera3D" type="Camera3D" parent="Node3D" unique_id=129780819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+attributes = SubResource("CameraAttributesPhysical_p76x4")
+fov = 37.849285

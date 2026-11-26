@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://blhymaea21ig2"]
+
+[sub_resource type="GDScript" id="GDScript_bth7p"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_fd8fx"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_40nvd"]
+
+[node name="PlayerController" type="CharacterBody3D" unique_id=81788998]
+script = SubResource("GDScript_bth7p")
+metadata/_custom_type_script = "uid://dd3oawxbrsjee"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=205984259]
+shape = SubResource("CylinderShape3D_fd8fx")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=497581623]
+mesh = SubResource("CapsuleMesh_40nvd")
+
+[node name="SpringArm3D" type="SpringArm3D" parent="." unique_id=1681012285]
+spring_length = 3.0
+
+[node name="Camera3D" type="Camera3D" parent="SpringArm3D" unique_id=547138671]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3)

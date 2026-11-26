@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://b3ikedns1hkos"]
+
+[ext_resource type="FontFile" uid="uid://dpfvjjka5osc6" path="res://Assets/Fonts/fot-rodin-pro-db-opentype_ufonts.com.otf" id="1_5lvsy"]
+
+[resource]
+default_font = ExtResource("1_5lvsy")
+default_font_size = 32

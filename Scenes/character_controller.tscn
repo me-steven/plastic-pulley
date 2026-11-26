@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://d1r3gh5lgck3y"]
+
+[ext_resource type="Script" uid="uid://dd3oawxbrsjee" path="res://Scripts/character_controller.gd" id="1_pou44"]
+[ext_resource type="PackedScene" uid="uid://je0th3kww0jo" path="res://Scenes/player_camera.tscn" id="2_0i4wi"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_5h7k8"]
+
+[sub_resource type="PrismMesh" id="PrismMesh_81m6x"]
+size = Vector3(1, 2, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_5h7k8"]
+radius = 0.11816406
+height = 0.493042
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=1985814957]
+script = ExtResource("1_pou44")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=156593293]
+shape = SubResource("CylinderShape3D_5h7k8")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CollisionShape3D" unique_id=878248708]
+mesh = SubResource("PrismMesh_81m6x")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="CollisionShape3D/MeshInstance3D" unique_id=6482590]
+transform = Transform3D(-4.3711392e-08, 0.99999994, -4.3711392e-08, 0, -4.3711385e-08, -1.0000001, -1.0000001, -4.3711385e-08, 1.9106857e-15, 1.0748744e-07, 0.45008206, -0.59248704)
+mesh = SubResource("CapsuleMesh_5h7k8")
+
+[node name="player_camera" parent="." unique_id=85276677 instance=ExtResource("2_0i4wi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
